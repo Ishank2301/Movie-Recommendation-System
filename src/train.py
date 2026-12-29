@@ -1,13 +1,14 @@
 import os
 import pickle
 import pandas as pd
-import warning
+from pathlib import Path
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
 # Paths
-DATA_PATH = "dataset/movies (2).csv"
-MODEL_DIR = "model"
+BASE = Path(__file__).resolve().parents[1]
+DATA_PATH = BASE / "dataset" / "movies (2).csv"
+MODEL_DIR = BASE / "model"
 
 os.makedirs(MODEL_DIR, exist_ok=True)
 
@@ -15,7 +16,7 @@ os.makedirs(MODEL_DIR, exist_ok=True)
 # Training function
 def train():
     print("📥 Loading dataset...")
-    movies = pd.read_csv("D:\Ai ml\Projects_ALL\movie-recommender-system-tmdb-dataset-main\dataset\movies (2).csv")
+    movies = pd.read_csv(DATA_PATH)
 
 
 

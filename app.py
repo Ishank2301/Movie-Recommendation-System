@@ -1,6 +1,5 @@
 import streamlit as st
-import pickle
-from src.recommender import recommend
+from src.recommender import recommend, catalog
 from src.tmdb import fetch_poster
 
 # Page config
@@ -10,13 +9,7 @@ st.set_page_config(
     layout="centered",
 )
 
-# Load data (cached)
-@st.cache_data
-def load_movies():
-    with open("model/movies.pkl", "rb") as f:
-        return pickle.load(f)
-
-movies = load_movies()
+movies = {title: movie_id for title, movie_id, *_ in catalog()}
 
 # UI Header
 st.markdown(
@@ -34,7 +27,7 @@ st.divider()
 # Movie selection
 selected_movie = st.selectbox(
     "🎥 Select a movie you like",
-    movies["title"].values,
+    list(movies),
     index=None,
     placeholder="Start typing a movie name...",
 )
@@ -59,7 +52,7 @@ if recommendations:
 
     for col, (movie, score) in zip(cols, recommendations):
         with col:
-            poster = fetch_poster(movie)
+            poster = fetch_poster(movies[movie])
             if poster:
                 st.image(poster, use_container_width=True)
             st.markdown(f"**{movie}**  \nSimilarity: `{score:.2f}`")
@@ -72,7 +65,7 @@ st.sidebar.markdown(
     """
     **Model**
     - Content-Based Filtering
-    - BERT Embeddings
+    - Genre, director and keyword sets
     - Cosine Similarity
 
     **Dataset**
@@ -80,7 +73,7 @@ st.sidebar.markdown(
 
     **Tech Stack**
     - Python
-    - Sentence Transformers
+    - Python standard library
     - Streamlit
     """
 )
