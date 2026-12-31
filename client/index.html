@@ -17,6 +17,9 @@
         <div class="fields"><label class="wide">Search titles<input type="search" maxlength="120" id="query" placeholder="e.g. Inception" autocomplete="off"></label>
           <label class="wide">Choose a movie<select id="movie" required></select></label>
           <label class="wide">Match by<select id="mode" required><option>Genres, director and keywords</option><option>Genres only</option><option>Director only</option></select></label></div>
+        <div class="wide"><button type="button" id="previous" disabled>Previous</button>
+          <span id="page" aria-live="polite">Page 1</span>
+          <button type="button" id="next" disabled>Next</button></div>
         <button>Find similar movies →</button>
       </form>
       <section aria-live="polite">

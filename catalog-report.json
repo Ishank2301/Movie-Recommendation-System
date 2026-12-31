@@ -1,0 +1,149 @@
+{
+  "rejected": [
+    {
+      "id": "126186",
+      "title": "Shanghai Calling",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "137955",
+      "title": "Crowsnest",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "162396",
+      "title": "The Big Swap",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "176074",
+      "title": "Reality Show",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "191229",
+      "title": "Iguana",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "194588",
+      "title": "Short Cut to Nirvana: Kumbh Mela",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "198370",
+      "title": "Mutual Friends",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "206412",
+      "title": "Lisa Picard Is Famous",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "219716",
+      "title": "Sparkler",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "279759",
+      "title": "Harrison Montgomery",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "281189",
+      "title": "Gory Gory Hallelujah",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "282128",
+      "title": "An American in Hollywood",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "294550",
+      "title": "The Outrageous Sophie Tucker",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "297100",
+      "title": "The Little Ponderosa Zoo",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "300327",
+      "title": "Death Calls",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "320435",
+      "title": "UnDivided",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "325140",
+      "title": "Hum To Mohabbat Karega",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "325579",
+      "title": "Diamond Ruff",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "328307",
+      "title": "Rise of the Entrepreneur: The Search for a Better Way",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "331493",
+      "title": "Light from the Darkroom",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "335874",
+      "title": "Childless",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "346081",
+      "title": "Sardaarji",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "357834",
+      "title": "The Algerian",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "365052",
+      "title": "The Looking Glass",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "371085",
+      "title": "Sharkskin",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "380097",
+      "title": "America Is Still the Place",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "38786",
+      "title": "The Blood of My Brother: A Story of Death in Iraq",
+      "reason": "Missing title, genres or valid numeric ID"
+    },
+    {
+      "id": "48382",
+      "title": "The Book of Mormon Movie, Volume 1: The Journey",
+      "reason": "Missing title, genres or valid numeric ID"
+    }
+  ],
+  "missing_year": [],
+  "invalid_votes": [],
+  "title_collisions": [],
+  "duplicate_ids": [],
+  "published": 4775
+}

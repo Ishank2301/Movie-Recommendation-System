@@ -6,6 +6,8 @@ The production client calls FastAPI on its own HTTPS origin. It reads the indexe
 
 Install `requirements-api.txt`, run `python prepare_release.py ../server-release` with a new destination, then run `python -m uvicorn main:app` from that directory to preview. Deploy only that directory to the existing Vercel project. The database, client and API ship together.
 
+The search API accepts a zero-based `page` and returns up to 100 titles ordered by normalized title and TMDB ID. Rebuilding the SQLite catalog replaces old positional IDs. Refresh a pre-migration selection. The [build report](catalog-report.json) records rejected rows, missing years, invalid votes and repeated title decisions. The previous 4,775-film export retained one film per title and year. Distinct IDs sharing those fields now get separate labels.
+
 ## Next-stage engineering plan
 
 [Engineering roadmap](ROADMAP.md) · Planned work and release criteria
