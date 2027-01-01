@@ -8,11 +8,13 @@ The following work is planned. Complete each phase’s acceptance checks before 
 
 ## Phase 1 · Immediate hardening and technical debt
 
-- [ ] Review `build_catalog.py` handling of missing years, nonnumeric vote counts and repeated title-year pairs. Record rejected rows and deterministic collision decisions in a build report. Preserve source IDs for distinct films sharing a name.
-- [ ] Replace enumeration-based IDs in `service.py` with stable source IDs and a versioned migration. Reject stale selections cleanly in `client/app.js`. Exercise title search at the 100-row limit and add deterministic paging.
-- [ ] Test director-only and genre-only mode on films with sparse metadata. Keep poster retrieval in `src/tmdb.py` optional so a missing key or timeout cannot block title selection.
+- [x] Review `build_catalog.py` handling of missing years, nonnumeric vote counts and repeated title-year pairs. Record rejected rows and deterministic collision decisions in a build report. Preserve source IDs for distinct films sharing a name.
+- [x] Replace enumeration-based IDs in `service.py` with stable source IDs and a versioned migration. Reject stale selections cleanly in `client/app.js`. Exercise title search at the 100-row limit and add deterministic paging.
+- [x] Test director-only and genre-only mode on films with sparse metadata. Keep poster retrieval in `src/tmdb.py` optional so a missing key or timeout cannot block title selection.
 
 **Acceptance** Reorder the export and insert a film ahead of existing entries. Existing IDs still resolve to the same films. Every added or removed entry relative to the 4,775-film snapshot has an explained reason.
+
+**Phase 1 verification** — Made film identifiers stable and handled sparse metadata and stale selections. 6 tests, release build and live API checks.
 
 ## Phase 2 · Production infrastructure and CI/CD
 
