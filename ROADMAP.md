@@ -18,11 +18,17 @@ The following work is planned. Complete each phase’s acceptance checks before 
 
 ## Phase 2 · Production infrastructure and CI/CD
 
-- [ ] Separate source parsing, SQLite population and HTTP serving so `prepare_release.py` can package a read-only application without rewriting Python source. Stamp the schema and source revision into the catalog.
-- [ ] Use a multi-stage `Dockerfile.service` to build dependencies and validate the index. Run the API under UID 10001. Add `docker-compose.yml` to verify first-run indexing, persistent volume upgrades and read-only operation.
+- [x] Separate source parsing, SQLite population and HTTP serving so `prepare_release.py` can package a read-only application without rewriting Python source. Stamp the schema and source revision into the catalog.
+- [x] Use a multi-stage `Dockerfile.service` to build dependencies and validate the index. Run the API under UID 10001. Add `docker-compose.yml` to verify first-run indexing, persistent volume upgrades and read-only operation.
 - [ ] Create GitHub Actions jobs for Ruff, `python build_catalog.py`, `python -m unittest test_recommender`, `python test_service.py` with HTTPX and the release build. Compare representative queries on a Vercel preview against the image.
 
 **Acceptance** Rebuild twice and compare sorted logical rows and search results. Require SQLite integrity checks, source attribution and no source CSV or training files in the public artifact. Roll back to the previous matched API and index on failure.
+
+**Phase 2 verification**
+
+Actions compared logical rows across two builds and rankings across writable, restarted and immutable services. A packaged release and protected preview matched on Inception across three modes. Production passed search and all three modes. Compare preview responses directly with the image and rehearse a paired rollback.
+
+The release used the Vercel CLI. The optional Actions deployment job still needs repository settings and a production token.
 
 ## Phase 3 · Observability and benchmarking
 
